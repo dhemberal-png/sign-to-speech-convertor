@@ -1,0 +1,8 @@
+opencv-python
+# Use a mediapipe version that still exposes the classic
+# `mp.solutions.hands` API used in `src/realtime_inference.py`.
+mediapipe==0.9.0.1
+tensorflow
+numpy
+pyttsx3
+matplotlib
